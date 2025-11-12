@@ -17,7 +17,7 @@ Run:
 ```bash
 make run
 # or
-PORT=8080 JWT_SECRET=supersecret go run ./cmd/server
+go run ./cmd/server
 ```
 
 Build Docker:
